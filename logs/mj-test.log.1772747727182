@@ -1,0 +1,37 @@
+INFO  21:38:08,536 - Compiling source file: C:\Users\Andrej\Desktop\PP1 Projekat\MJCompiler\test\program.mj
+INFO  21:38:08,579 - #2 program
+INFO  21:38:08,579 - #45 test302
+INFO  21:38:08,579 - #5 const
+INFO  21:38:08,580 - #45 int
+INFO  21:38:08,580 - #45 jedan
+INFO  21:38:08,581 - #7 =
+INFO  21:38:08,581 - #46 1
+INFO  21:38:08,581 - #6 ;
+INFO  21:38:08,582 - #45 int
+INFO  21:38:08,582 - #45 i
+INFO  21:38:08,582 - #6 ;
+INFO  21:38:08,590 - #45 bool
+INFO  21:38:08,610 - #45 ibool
+INFO  21:38:08,610 - #6 ;
+INFO  21:38:08,610 - #45 int
+INFO  21:38:08,610 - #45 niz
+INFO  21:38:08,610 - #9 [
+INFO  21:38:08,610 - #10 ]
+INFO  21:38:08,610 - #6 ;
+INFO  21:38:08,610 - #3 {
+INFO  21:38:08,610 - #45 int
+INFO  21:38:08,611 - #45 sum
+INFO  21:38:08,612 - #11 (
+INFO  21:38:08,612 - #45 int
+INFO  21:38:08,612 - #45 z
+INFO  21:38:08,612 - #8 ,
+INFO  21:38:08,612 - #45 int
+INFO  21:38:08,612 - #45 d
+INFO  21:38:08,612 - #12 )
+INFO  21:38:08,619 - #3 {
+INFO  21:38:08,619 - #17 return
+INFO  21:38:08,620 - #45 z
+INFO  21:38:08,633 - #42 +
+ERROR 21:38:08,633 - 
+Sintaksna greska na liniji 15
+ERROR 21:38:08,633 - Fatalna greska, parsiranje se ne moze nastaviti na liniji 15

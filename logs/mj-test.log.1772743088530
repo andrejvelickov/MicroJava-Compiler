@@ -1,0 +1,55 @@
+INFO  21:33:31,371 - Compiling source file: C:\Users\Andrej\Desktop\PP1 Projekat\MJCompiler\test\program.mj
+INFO  21:33:31,403 - #2 program
+INFO  21:33:31,403 - #45 Keske
+INFO  21:33:31,403 - #5 const
+INFO  21:33:31,404 - #45 int
+INFO  21:33:31,404 - #45 pi
+INFO  21:33:31,404 - #7 =
+INFO  21:33:31,404 - #46 3
+INFO  21:33:31,404 - #6 ;
+INFO  21:33:31,405 - #3 {
+INFO  21:33:31,406 - #13 void
+INFO  21:33:31,406 - #45 main
+INFO  21:33:31,406 - #11 (
+INFO  21:33:31,406 - #12 )
+INFO  21:33:31,407 - #3 {
+INFO  21:33:31,407 - #4 }
+INFO  21:33:31,408 - #4 }
+INFO  21:33:31,410 - Program(
+  ProgName(
+   Keske
+  ) [ProgName]
+  ConstVarDeclList_const(
+    ConstVarDeclList_e(
+    ) [ConstVarDeclList_e]
+    ConstDeclList(
+      Type(
+       int
+      ) [Type]
+      ConstDecl(
+       pi
+        ConstVal_n(
+         3
+        ) [ConstVal_n]
+      ) [ConstDecl]
+      ConstDeclMore_e(
+      ) [ConstDeclMore_e]
+    ) [ConstDeclList]
+  ) [ConstVarDeclList_const]
+  MethodDeclList_ne(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodDeclName_v(
+       main
+      ) [MethodDeclName_v]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDeclListE_e(
+      ) [VarDeclListE_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_ne]
+) [Program]
+INFO  21:33:31,410 - ===================================

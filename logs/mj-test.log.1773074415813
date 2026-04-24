@@ -1,0 +1,141 @@
+INFO  21:51:20,587 - Compiling source file: C:\Users\Andrej\Desktop\PP1 Projekat\MJCompiler\test\program.mj
+INFO  21:51:20,626 - #2 program
+INFO  21:51:20,626 - #45 test302
+INFO  21:51:20,626 - #5 const
+INFO  21:51:20,626 - #45 int
+INFO  21:51:20,626 - #45 jedan
+INFO  21:51:20,627 - #7 =
+INFO  21:51:20,627 - #46 1
+INFO  21:51:20,627 - #6 ;
+INFO  21:51:20,628 - #45 int
+INFO  21:51:20,628 - #45 i
+INFO  21:51:20,628 - #6 ;
+INFO  21:51:20,628 - #45 bool
+INFO  21:51:20,629 - #45 ibool
+INFO  21:51:20,629 - #6 ;
+INFO  21:51:20,629 - #44 enum
+INFO  21:51:20,629 - #45 Boja
+INFO  21:51:20,629 - #3 {
+INFO  21:51:20,638 - #45 CRVENA
+INFO  21:51:20,638 - #7 =
+INFO  21:51:20,638 - #46 4
+INFO  21:51:20,638 - #8 ,
+INFO  21:51:20,638 - #45 BELA
+INFO  21:51:20,638 - #7 =
+INFO  21:51:20,638 - #46 3
+INFO  21:51:20,638 - #8 ,
+INFO  21:51:20,639 - #45 ZUTA
+INFO  21:51:20,639 - #4 }
+INFO  21:51:20,646 - #45 int
+INFO  21:51:20,654 - #45 niz
+INFO  21:51:20,654 - #9 [
+INFO  21:51:20,654 - #10 ]
+INFO  21:51:20,654 - #6 ;
+INFO  21:51:20,654 - #3 {
+INFO  21:51:20,654 - #13 void
+INFO  21:51:20,654 - #45 main
+INFO  21:51:20,654 - #11 (
+INFO  21:51:20,655 - #12 )
+INFO  21:51:20,655 - #3 {
+INFO  21:51:20,655 - #4 }
+INFO  21:51:20,656 - #4 }
+INFO  21:51:20,660 - Program(
+  ProgName(
+   test302
+  ) [ProgName]
+  ConstVarDeclList_var(
+    ConstVarDeclList_enum(
+      ConstVarDeclList_var(
+        ConstVarDeclList_var(
+          ConstVarDeclList_const(
+            ConstVarDeclList_e(
+            ) [ConstVarDeclList_e]
+            ConstDeclList(
+              Type(
+               int
+              ) [Type]
+              ConstDecl(
+               jedan
+                ConstVal_n(
+                 1
+                ) [ConstVal_n]
+              ) [ConstDecl]
+              ConstDeclMore_e(
+              ) [ConstDeclMore_e]
+            ) [ConstDeclList]
+          ) [ConstVarDeclList_const]
+          VarDeclList(
+            Type(
+             int
+            ) [Type]
+            VarDecl_nb(
+             i
+            ) [VarDecl_nb]
+            VarDeclMore_e(
+            ) [VarDeclMore_e]
+          ) [VarDeclList]
+        ) [ConstVarDeclList_var]
+        VarDeclList(
+          Type(
+           bool
+          ) [Type]
+          VarDecl_nb(
+           ibool
+          ) [VarDecl_nb]
+          VarDeclMore_e(
+          ) [VarDeclMore_e]
+        ) [VarDeclList]
+      ) [ConstVarDeclList_var]
+      EnumDeclList(
+        EnumDeclName(
+         Boja
+        ) [EnumDeclName]
+        EnumDecl_ia(
+         CRVENA
+         4
+        ) [EnumDecl_ia]
+        EnumDeclMore_comma(
+          EnumDecl_ia(
+           BELA
+           3
+          ) [EnumDecl_ia]
+          EnumDeclMore_comma(
+            EnumDecl_i(
+             ZUTA
+            ) [EnumDecl_i]
+            EnumDeclMore_e(
+            ) [EnumDeclMore_e]
+          ) [EnumDeclMore_comma]
+        ) [EnumDeclMore_comma]
+      ) [EnumDeclList]
+    ) [ConstVarDeclList_enum]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_b(
+       niz
+      ) [VarDecl_b]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDeclList]
+  ) [ConstVarDeclList_var]
+  MethodDeclList_ne(
+    MethodDeclList_e(
+    ) [MethodDeclList_e]
+    MethodDecl(
+      MethodDeclName_v(
+       main
+      ) [MethodDeclName_v]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDeclListE_e(
+      ) [VarDeclListE_e]
+      StatementList_e(
+      ) [StatementList_e]
+    ) [MethodDecl]
+  ) [MethodDeclList_ne]
+) [Program]
+INFO  21:51:20,660 - ===================================
+ERROR 21:51:20,665 - Enum konstanta sa datom vrednoscu vec postoji na liniji 9
+INFO  21:51:20,665 - ===================================

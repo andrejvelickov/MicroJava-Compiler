@@ -1,0 +1,36 @@
+program TestSemErr
+    int a;
+    char c;
+    bool b;
+    int arr[];
+{
+    void printVal(int val) {
+        print(val);
+    }
+
+    void main() {
+        // 1. Nedeklarisane promenljive
+        x = 5; 
+        
+        // 2. Nekompatibilni tipovi pri dodeli
+        a = 'A'; 
+        c = 10;  
+        b = 1;   
+        
+        // 3. Nekompatibilni tipovi u izrazima
+        a = a + true; 
+        c = c * 2;
+        
+        // 4. Greske sa nizovima
+        arr = new char[5]; // arr je int[], ne moze new char[]
+        a = arr['c'];      // Indeks niza mora biti int
+        
+        // 5. Greske pri pozivu funkcija
+        printVal(1, 2);    // Pogresan broj argumenata
+        a();               // Pokusaj poziva promenljive kao funkcije
+        
+        // 6. Greske toka programa
+        break;             // break izvan petlje
+        continue;          // continue izvan petlje
+    }
+}

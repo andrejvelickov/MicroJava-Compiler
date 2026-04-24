@@ -1,0 +1,25 @@
+program TestSynErr
+    int a, +, b; // Oporavak: deklaracija globalne promenljive (ignorise do ; ili ,)
+    int c;
+{
+    // Oporavak: deklaracija formalnog parametra (ignorise do , ili ) )
+    void foo(int x, int *, int z) {
+        print(x);
+    }
+
+    void main() {
+        c = 5;
+        
+        // Oporavak: iskaz dodele (ignorise do ;)
+        c = * 10; 
+        
+        // Oporavak: logicki izraz unutar if konstrukcije (ignorise do ) )
+        if (c == + 3) {
+            print('E');
+        } else {
+            print('O');
+        }
+        
+        foo(1, 2, 3);
+    }
+}

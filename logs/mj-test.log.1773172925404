@@ -1,0 +1,373 @@
+INFO  21:01:22,164 - Compiling source file: C:\Users\Andrej\Desktop\PP1 Projekat\MJCompiler\test\program.mj
+INFO  21:01:22,203 - #2 program
+INFO  21:01:22,204 - #45 TestSynErr
+INFO  21:01:22,204 - #45 int
+INFO  21:01:22,204 - #45 a
+INFO  21:01:22,205 - #8 ,
+INFO  21:01:22,205 - #42 +
+ERROR 21:01:22,205 - Syntax error na liniji 2
+INFO  21:01:22,205 - #8 ,
+INFO  21:01:22,205 - #45 b
+INFO  21:01:22,205 - #6 ;
+INFO  21:01:22,205 - #45 int
+INFO  21:01:22,214 - #45 c
+INFO  21:01:22,214 - #6 ;
+INFO  21:01:22,214 - #3 {
+INFO  21:01:22,214 - #13 void
+INFO  21:01:22,214 - #45 foo
+INFO  21:01:22,214 - #11 (
+INFO  21:01:22,214 - #45 int
+INFO  21:01:22,214 - #45 x
+INFO  21:01:22,214 - #8 ,
+INFO  21:01:22,214 - #45 int
+INFO  21:01:22,215 - #39 *
+ERROR 21:01:22,215 - Syntax error na liniji 6
+INFO  21:01:22,215 - #8 ,
+INFO  21:01:22,215 - #45 int
+INFO  21:01:22,215 - #45 z
+INFO  21:01:22,215 - #12 )
+INFO  21:01:22,222 - #3 {
+INFO  21:01:22,222 - #19 print
+INFO  21:01:22,223 - #11 (
+INFO  21:01:22,223 - #45 x
+INFO  21:01:22,223 - #12 )
+INFO  21:01:22,224 - #6 ;
+INFO  21:01:22,224 - #4 }
+INFO  21:01:22,224 - #13 void
+INFO  21:01:22,225 - #45 main
+INFO  21:01:22,225 - #11 (
+INFO  21:01:22,225 - #12 )
+INFO  21:01:22,225 - #3 {
+INFO  21:01:22,225 - #45 c
+INFO  21:01:22,225 - #7 =
+INFO  21:01:22,225 - #46 5
+INFO  21:01:22,226 - #6 ;
+INFO  21:01:22,226 - #45 c
+INFO  21:01:22,226 - #7 =
+INFO  21:01:22,226 - #39 *
+ERROR 21:01:22,226 - Syntax error na liniji 14
+INFO  21:01:22,226 - #46 10
+INFO  21:01:22,226 - #6 ;
+INFO  21:01:22,226 - #14 if
+INFO  21:01:22,227 - #11 (
+INFO  21:01:22,227 - #45 c
+INFO  21:01:22,234 - #24 ==
+INFO  21:01:22,234 - #42 +
+ERROR 21:01:22,234 - Syntax error na liniji 17
+INFO  21:01:22,234 - #46 3
+INFO  21:01:22,234 - #12 )
+INFO  21:01:22,234 - #3 {
+INFO  21:01:22,234 - #19 print
+INFO  21:01:22,234 - #11 (
+INFO  21:01:22,234 - #48 E
+INFO  21:01:22,234 - #12 )
+INFO  21:01:22,234 - #6 ;
+INFO  21:01:22,234 - #4 }
+INFO  21:01:22,235 - #25 else
+INFO  21:01:22,235 - #3 {
+INFO  21:01:22,235 - #19 print
+INFO  21:01:22,236 - #11 (
+INFO  21:01:22,236 - #48 O
+INFO  21:01:22,236 - #12 )
+INFO  21:01:22,236 - #6 ;
+INFO  21:01:22,236 - #4 }
+INFO  21:01:22,236 - #45 foo
+INFO  21:01:22,236 - #11 (
+INFO  21:01:22,236 - #46 1
+INFO  21:01:22,236 - #8 ,
+INFO  21:01:22,237 - #46 2
+INFO  21:01:22,237 - #8 ,
+INFO  21:01:22,237 - #46 3
+INFO  21:01:22,237 - #12 )
+INFO  21:01:22,237 - #6 ;
+INFO  21:01:22,238 - #4 }
+INFO  21:01:22,238 - #4 }
+INFO  21:01:22,241 - Program(
+  ProgName(
+   TestSynErr
+  ) [ProgName]
+  ConstVarDeclList_var(
+    ConstVarDeclList_var(
+      ConstVarDeclList_e(
+      ) [ConstVarDeclList_e]
+      VarDeclList(
+        Type(
+         int
+        ) [Type]
+        VarDecl_nb(
+         a
+        ) [VarDecl_nb]
+        VarDeclMore_comma(
+          VarDecl_error(
+          ) [VarDecl_error]
+          VarDeclMore_comma(
+            VarDecl_nb(
+             b
+            ) [VarDecl_nb]
+            VarDeclMore_e(
+            ) [VarDeclMore_e]
+          ) [VarDeclMore_comma]
+        ) [VarDeclMore_comma]
+      ) [VarDeclList]
+    ) [ConstVarDeclList_var]
+    VarDeclList(
+      Type(
+       int
+      ) [Type]
+      VarDecl_nb(
+       c
+      ) [VarDecl_nb]
+      VarDeclMore_e(
+      ) [VarDeclMore_e]
+    ) [VarDeclList]
+  ) [ConstVarDeclList_var]
+  MethodDeclList_ne(
+    MethodDeclList_ne(
+      MethodDeclList_e(
+      ) [MethodDeclList_e]
+      MethodDecl(
+        MethodDeclName_v(
+         foo
+        ) [MethodDeclName_v]
+        FormParsList_ne(
+          FormPars_nb(
+            Type(
+             int
+            ) [Type]
+           x
+          ) [FormPars_nb]
+          FormParsMore_comma(
+            FormPars_error(
+            ) [FormPars_error]
+            FormParsMore_comma(
+              FormPars_nb(
+                Type(
+                 int
+                ) [Type]
+               z
+              ) [FormPars_nb]
+              FormParsMore_e(
+              ) [FormParsMore_e]
+            ) [FormParsMore_comma]
+          ) [FormParsMore_comma]
+        ) [FormParsList_ne]
+        VarDeclListE_e(
+        ) [VarDeclListE_e]
+        StatementList_ne(
+          StatementList_e(
+          ) [StatementList_e]
+          Statement_ss(
+            SingleStatement_print1(
+              Expr_atl(
+                AddopTermList_t(
+                  Term(
+                    MulopFactor_f(
+                      Factor(
+                        Unary_e(
+                        ) [Unary_e]
+                        UFactor_dv(
+                          Designator_i(
+                           x
+                          ) [Designator_i]
+                        ) [UFactor_dv]
+                      ) [Factor]
+                    ) [MulopFactor_f]
+                  ) [Term]
+                ) [AddopTermList_t]
+              ) [Expr_atl]
+            ) [SingleStatement_print1]
+          ) [Statement_ss]
+        ) [StatementList_ne]
+      ) [MethodDecl]
+    ) [MethodDeclList_ne]
+    MethodDecl(
+      MethodDeclName_v(
+       main
+      ) [MethodDeclName_v]
+      FormParsList_e(
+      ) [FormParsList_e]
+      VarDeclListE_e(
+      ) [VarDeclListE_e]
+      StatementList_ne(
+        StatementList_ne(
+          StatementList_ne(
+            StatementList_ne(
+              StatementList_e(
+              ) [StatementList_e]
+              Statement_ss(
+                SingleStatement_ds(
+                  DesignatorStatement_expr(
+                    Designator_i(
+                     c
+                    ) [Designator_i]
+                    Assignop(
+                    ) [Assignop]
+                    Expr_atl(
+                      AddopTermList_t(
+                        Term(
+                          MulopFactor_f(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              UFactor_n(
+                               5
+                              ) [UFactor_n]
+                            ) [Factor]
+                          ) [MulopFactor_f]
+                        ) [Term]
+                      ) [AddopTermList_t]
+                    ) [Expr_atl]
+                  ) [DesignatorStatement_expr]
+                ) [SingleStatement_ds]
+              ) [Statement_ss]
+            ) [StatementList_ne]
+            Statement_ss(
+              SingleStatement_ds(
+                DesignatorStatement_error(
+                ) [DesignatorStatement_error]
+              ) [SingleStatement_ds]
+            ) [Statement_ss]
+          ) [StatementList_ne]
+          Statement_ss(
+            SingleStatement_if_error(
+              Statement_s(
+                Statements(
+                  StatementList_ne(
+                    StatementList_e(
+                    ) [StatementList_e]
+                    Statement_ss(
+                      SingleStatement_print1(
+                        Expr_atl(
+                          AddopTermList_t(
+                            Term(
+                              MulopFactor_f(
+                                Factor(
+                                  Unary_e(
+                                  ) [Unary_e]
+                                  UFactor_c(
+                                   E
+                                  ) [UFactor_c]
+                                ) [Factor]
+                              ) [MulopFactor_f]
+                            ) [Term]
+                          ) [AddopTermList_t]
+                        ) [Expr_atl]
+                      ) [SingleStatement_print1]
+                    ) [Statement_ss]
+                  ) [StatementList_ne]
+                ) [Statements]
+              ) [Statement_s]
+              ElseStmt_yes(
+                Else(
+                ) [Else]
+                Statement_s(
+                  Statements(
+                    StatementList_ne(
+                      StatementList_e(
+                      ) [StatementList_e]
+                      Statement_ss(
+                        SingleStatement_print1(
+                          Expr_atl(
+                            AddopTermList_t(
+                              Term(
+                                MulopFactor_f(
+                                  Factor(
+                                    Unary_e(
+                                    ) [Unary_e]
+                                    UFactor_c(
+                                     O
+                                    ) [UFactor_c]
+                                  ) [Factor]
+                                ) [MulopFactor_f]
+                              ) [Term]
+                            ) [AddopTermList_t]
+                          ) [Expr_atl]
+                        ) [SingleStatement_print1]
+                      ) [Statement_ss]
+                    ) [StatementList_ne]
+                  ) [Statements]
+                ) [Statement_s]
+              ) [ElseStmt_yes]
+            ) [SingleStatement_if_error]
+          ) [Statement_ss]
+        ) [StatementList_ne]
+        Statement_ss(
+          SingleStatement_ds(
+            DesignatorStatement_ap(
+              Designator_i(
+               foo
+              ) [Designator_i]
+              ActParsList_ne(
+                ActParsListBegin(
+                ) [ActParsListBegin]
+                ActPars(
+                  Expr_atl(
+                    AddopTermList_t(
+                      Term(
+                        MulopFactor_f(
+                          Factor(
+                            Unary_e(
+                            ) [Unary_e]
+                            UFactor_n(
+                             1
+                            ) [UFactor_n]
+                          ) [Factor]
+                        ) [MulopFactor_f]
+                      ) [Term]
+                    ) [AddopTermList_t]
+                  ) [Expr_atl]
+                ) [ActPars]
+                ActParsMore_more(
+                  ActPars(
+                    Expr_atl(
+                      AddopTermList_t(
+                        Term(
+                          MulopFactor_f(
+                            Factor(
+                              Unary_e(
+                              ) [Unary_e]
+                              UFactor_n(
+                               2
+                              ) [UFactor_n]
+                            ) [Factor]
+                          ) [MulopFactor_f]
+                        ) [Term]
+                      ) [AddopTermList_t]
+                    ) [Expr_atl]
+                  ) [ActPars]
+                  ActParsMore_more(
+                    ActPars(
+                      Expr_atl(
+                        AddopTermList_t(
+                          Term(
+                            MulopFactor_f(
+                              Factor(
+                                Unary_e(
+                                ) [Unary_e]
+                                UFactor_n(
+                                 3
+                                ) [UFactor_n]
+                              ) [Factor]
+                            ) [MulopFactor_f]
+                          ) [Term]
+                        ) [AddopTermList_t]
+                      ) [Expr_atl]
+                    ) [ActPars]
+                    ActParsMore_e(
+                    ) [ActParsMore_e]
+                  ) [ActParsMore_more]
+                ) [ActParsMore_more]
+              ) [ActParsList_ne]
+            ) [DesignatorStatement_ap]
+          ) [SingleStatement_ds]
+        ) [Statement_ss]
+      ) [StatementList_ne]
+    ) [MethodDecl]
+  ) [MethodDeclList_ne]
+) [Program]
+INFO  21:01:22,242 - ===================================
+INFO  21:01:22,251 - Pretraga na 7(x), nadjeno Formalni argument x Var x: int, 0, 1 
+INFO  21:01:22,252 - Pretraga na 11(c), nadjeno Globalna promenljiva c Var c: int, 2, 0 
+ERROR 21:01:22,252 - Razlicit broj formalnih i iskoriscenih parametara metode na liniji 23
+INFO  21:01:22,252 - ===================================
+ERROR 21:01:22,253 - Parsiranje NIJE uspesno zavrseno!
