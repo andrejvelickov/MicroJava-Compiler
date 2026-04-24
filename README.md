@@ -1,4 +1,3 @@
-# MicroJava-Compiler
 # MicroJava Compiler
 
 A full compiler for the **MicroJava** programming language, developed as a university project for the **Principles of Programming Languages 1 (PP1)** course at ETF Belgrade. The compiler is implemented in Java and targets the **MicroJava Virtual Machine (MJ VM)**, producing `.obj` bytecode files that can be executed by the MJ runtime.
